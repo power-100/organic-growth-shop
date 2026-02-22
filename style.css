@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+
+.header {
+    background-color: rgb(67, 182, 117);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(22, 121, 66);
+    padding: 10px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+    margin: 0 15px;
+}
+
+.home {
+    text-align: center;
+    padding: 50px;
+    /* margin-bottom: 150px; */
+    margin: 11vh;
+}
+
+.footer {
+    background-color: rgb(67, 182, 117);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+
+.form-container {
+    width: 40vw;
+    margin: 80px auto;
+    text-align: center;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+}
+
+.table {
+    width: 70vw;
+    margin: 40px auto;
+    border-collapse: collapse;
+    text-align: center;
+    margin-bottom: 23vh;
+}
+
+.table th, .table td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+button {
+  color: white;
+  font-size: 20px;
+  border: none;
+  border-radius: 30px;
+  background-color: rgb(22, 121, 66);
+  padding: 15px 25px;
+}
